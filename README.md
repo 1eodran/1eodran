@@ -1,14 +1,46 @@
-# 권수현
+<img src="images/banner.svg" width="100%" alt="권수현, AI 서비스 개발자. 필요한 데이터를 직접 모아 서비스를 끝까지 만듭니다.">
 
-**AI 서비스 개발자** · 필요한 데이터를 직접 모아 서비스를 끝까지 만듭니다.
+### 기술 스택
+
+<img src="images/stack.svg" alt="Python, Java, Flask, Spring, MySQL, PostgreSQL, Docker, scikit-learn">
 
 ### 프로젝트
 
-| 프로젝트 | 역할 | 기술 |
-| :--- | :--- | :--- |
-| [**배달도서관**](https://github.com/1eodran/library_delivery)<br>창원시 도서관 13곳의 책을 검색하고 배달 신청하는 모바일 웹<br><sub>2024.09 – 2025.05, 2026.10 고도화</sub> | 1인 개발 (졸업작품) | `Flask` `MySQL` `OpenCV` `Docker` |
-| [**CNC 설비고장 예측 AI Agent**](https://github.com/1eodran/cnc_milling_machine)<br>설비 고장 위험과 공구 주문 시점을 알려 주는 대시보드<br><sub>2026.06</sub> | 1인 개발 (사이드 프로젝트) | `scikit-learn` `LangChain` `Streamlit` |
-| [**RE: VIEW**](https://github.com/1eodran/miniproject5)<br>리뷰로 AI 책 표지를 만드는 독서 기록 서비스<br><sub>2026.12</sub> | 팀 프로젝트 | `Spring Boot` `PostgreSQL` |
+<table>
+<tr>
+<td width="280"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_delivery.png" width="260" alt="도서관 레벨을 보여 주는 창원시 지도 화면"></a></td>
+<td>
+
+[**배달도서관**](https://github.com/1eodran/library_delivery) · 1인 개발 (졸업작품)<br>
+창원시 도서관 13곳의 책을 검색하고 배달 신청하는 모바일 웹<br>
+<sub>2024.09 – 2025.05, 2026.10 고도화</sub><br>
+`Flask` `MySQL` `OpenCV` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="280"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc.png" width="260" alt="설비 고장 확률과 위험 부위를 보여 주는 화면"></a></td>
+<td>
+
+[**CNC 설비고장 예측 AI Agent**](https://github.com/1eodran/cnc_milling_machine) · 1인 개발 (사이드 프로젝트)<br>
+설비 고장 위험과 공구 주문 시점을 알려 주는 대시보드<br>
+<sub>2026.06</sub><br>
+`scikit-learn` `LangChain` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td width="280"><a href="https://github.com/1eodran/miniproject5"><img src="images/review.png" width="260" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
+<td>
+
+[**RE: VIEW**](https://github.com/1eodran/miniproject5) · 팀 프로젝트<br>
+리뷰로 AI 책 표지를 만드는 독서 기록 서비스<br>
+<sub>2026.12</sub><br>
+`Spring Boot` `PostgreSQL`
+
+</td>
+</tr>
+</table>
 
 ### 학력 및 교육
 
