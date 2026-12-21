@@ -2,9 +2,7 @@
 
 ### 기술 스택
 
-<img src="images/stack.svg" alt="Python, Java, C, Flask, Spring, MySQL, PostgreSQL, scikit-learn, Docker, Git, Notion">
-
-<sub>Python · Java · C · Flask · Spring · MySQL · PostgreSQL · scikit-learn · Docker · Git · Notion</sub>
+<img src="images/stack.svg" alt="Python, Java, C, Flask, Spring, MySQL, scikit-learn, Docker, Git, Notion">
 
 ### 프로젝트
 
