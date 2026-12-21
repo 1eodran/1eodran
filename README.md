@@ -8,13 +8,13 @@
 
 <table>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_delivery.png" width="100%" alt="도서관 레벨을 보여 주는 창원시 지도 화면"></a></td>
+<td width="38%"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_delivery.png" width="100%" alt="누적 포인트에 따라 Lv4~Lv9 건물로 자란 창원시 도서관 지도"></a></td>
 <td width="62%">
 
 [**배달도서관**](https://github.com/1eodran/library_delivery)<br>
-창원시 도서관 13곳의 책을 검색하고 배달 신청하는 웹 서비스 (전국으로 확장 가능한 구조)<br>
-<sub>1인 개발 (졸업작품) · 2024.09 – 2025.05, 2026.10 고도화</sub><br>
-`Flask` `MySQL` `OpenCV` `Docker`
+창원시 도서관 13곳의 책을 검색해 배달받고, 도서관 키우기 · AI 월간 리캡으로 재미있게 독서하는 웹 서비스 (전국으로 확장 가능한 구조)<br>
+<sub>1인 개발 (졸업작품) · 2024.09 – 2025.05, 2026.10~12 고도화</sub><br>
+`Flask` `MySQL` `OpenCV` `Groq` `Docker`
 
 </td>
 </tr>
