@@ -1,8 +1,8 @@
-<img src="images/banner.svg" width="100%" alt="권수현, AI 서비스 개발자. 필요한 데이터를 직접 모아 서비스를 끝까지 만듭니다.">
+<img src="images/banner.svg" width="100%" alt="안녕하세요, 권수현입니다. AI 서비스 개발자. 필요한 데이터를 직접 모아 서비스를 끝까지 만듭니다.">
 
 ### 기술 스택
 
-<img src="images/stack.svg" alt="Python, Java, C, Flask, Spring, MySQL, scikit-learn, Docker, Git, Notion">
+<img src="images/stack.svg" alt="Python, Java, C, Flask, Spring, MySQL, scikit-learn, Docker, AWS, Git, Notion">
 
 ### 프로젝트
 
