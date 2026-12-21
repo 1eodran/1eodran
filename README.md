@@ -12,7 +12,7 @@
 <td width="62%">
 
 [**배달도서관**](https://github.com/1eodran/library_delivery)<br>
-창원시 도서관 13곳의 책을 검색하고 배달 신청하는 웹 서비스<br>
+창원시 도서관 13곳의 책을 검색하고 배달 신청하는 웹 서비스 (전국으로 확장 가능한 구조)<br>
 <sub>1인 개발 (졸업작품) · 2024.09 – 2025.05, 2026.10 고도화</sub><br>
 `Flask` `MySQL` `OpenCV` `Docker`
 
