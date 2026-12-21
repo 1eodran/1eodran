@@ -7,7 +7,7 @@
 | 프로젝트 | 역할 | 기술 |
 | :--- | :--- | :--- |
 | [**배달도서관**](https://github.com/1eodran/library_delivery)<br>창원시 도서관 13곳의 책을 검색하고 배달 신청하는 모바일 웹<br><sub>2024.09 – 2025.05, 2026.10 고도화</sub> | 1인 개발 (졸업작품) | `Flask` `MySQL` `OpenCV` `Docker` |
-| [**CNC 설비고장 예측 AI Agent**](https://github.com/1eodran/cnc_milling_machine)<br>설비 고장 위험과 공구 주문 시점을 알려 주는 대시보드<br><sub>2026.06</sub> | 1인 개발 | `scikit-learn` `LangChain` `Streamlit` |
+| [**CNC 설비고장 예측 AI Agent**](https://github.com/1eodran/cnc_milling_machine)<br>설비 고장 위험과 공구 주문 시점을 알려 주는 대시보드<br><sub>2026.06</sub> | 1인 개발 (사이드 프로젝트) | `scikit-learn` `LangChain` `Streamlit` |
 | [**RE: VIEW**](https://github.com/1eodran/miniproject5)<br>리뷰로 AI 책 표지를 만드는 독서 기록 서비스<br><sub>2026.12</sub> | 팀 프로젝트 · 백엔드 (도서 검색, 내 서재, 예외 처리) | `Spring Boot` `PostgreSQL` |
 
 ### 교육
