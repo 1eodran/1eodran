@@ -26,13 +26,13 @@ CNC 밀링머신의 고장 위험과 공구 주문 시점을 알려 주고, 고�
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/miniproject5"><img src="images/review_shelf.png" width="100%" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
+<td width="38%"><a href="https://github.com/1eodran/miniproject6"><img src="images/review_shelf.png" width="100%" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
 <td width="62%">
 
-[**RE: VIEW**](https://github.com/1eodran/miniproject5)<br>
-리뷰로 AI 책 표지를 만드는 독서 기록 서비스<br>
-<sub>팀 프로젝트 · 2026.12</sub><br>
-`Spring Boot` `PostgreSQL` `OpenAI Images`
+[**RE: VIEW**](https://github.com/1eodran/miniproject6)<br>
+리뷰로 AI 책 표지를 만드는 독서 기록 서비스. 코드를 병합하면 테스트 · 빌드 · AWS 배포가 자동으로 이어짐<br>
+<sub>팀 프로젝트 · 2026.12 · [5차 백엔드 개발](https://github.com/1eodran/miniproject5) → 6차 AWS 배포</sub><br>
+`AWS` `CodePipeline` `Spring Boot` `React` `PostgreSQL` `OpenAI Images`
 
 </td>
 </tr>
