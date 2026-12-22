@@ -15,13 +15,13 @@
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc.png" width="100%" alt="설비 고장 확률과 위험 부위를 보여 주는 화면"></a></td>
+<td width="38%"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc.png" width="100%" alt="고장 확률 96.8%와 위험한 부품을 기계 그림에 표시한 고장 예측 화면"></a></td>
 <td width="62%">
 
 [**CNC 설비고장 예측 AI Agent**](https://github.com/1eodran/cnc_milling_machine)<br>
-설비 고장 위험과 공구 주문 시점을 알려 주는 대시보드<br>
-<sub>1인 개발 (사이드 프로젝트) · 2026.06</sub><br>
-`scikit-learn` `LangChain` `Streamlit`
+설비 고장 위험과 공구 주문 시점을 알려 주고, 고장과 재고를 한 번에 물어볼 수 있는 대시보드<br>
+<sub>1인 개발 (사이드 프로젝트) · 2026.06, 2026.12 고도화</sub><br>
+`scikit-learn` `FastAPI` `LangChain` `Groq LLM` `Streamlit`
 
 </td>
 </tr>
