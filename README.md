@@ -1,9 +1,5 @@
 <img src="images/banner-navy.svg" width="100%" alt="안녕하세요, 권수현입니다. 필요한 데이터를 직접 모아 서비스를 끝까지 만듭니다.">
 
-### 기술 스택
-
-<img src="images/stack.svg" alt="Python, Java, Spring, MySQL, Jupyter, Docker, AWS, Linux, Git">
-
 ### 프로젝트
 
 <table>
@@ -52,3 +48,11 @@
 ### 자격증
 
 정보처리기사 · SQLD · ADsP · 컴퓨터활용능력 1급
+
+### 기술 스택
+
+| 구분 | 기술 |
+| :--- | :--- |
+| AI · 데이터 | <img src="images/stack-ai.svg" alt="Python, scikit-learn, LangChain, Jupyter"> |
+| 백엔드 | <img src="images/stack-backend.svg" alt="Java, Spring, Flask, MySQL"> |
+| 인프라 · 도구 | <img src="images/stack-infra.svg" alt="Docker, AWS, Linux, Git"> |
