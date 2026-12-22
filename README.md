@@ -32,7 +32,7 @@
 [**RE: VIEW**](https://github.com/1eodran/miniproject5)<br>
 리뷰로 AI 책 표지를 만드는 독서 기록 서비스<br>
 <sub>팀 프로젝트 · 2026.12</sub><br>
-`Spring Boot` `PostgreSQL`
+`Spring Boot` `PostgreSQL` `OpenAI Images`
 
 </td>
 </tr>
