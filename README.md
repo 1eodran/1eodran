@@ -20,7 +20,7 @@
 
 [**CNC 설비고장 예측 AI Agent**](https://github.com/1eodran/cnc_milling_machine)<br>
 설비 고장 위험과 공구 주문 시점을 알려 주고, 고장과 재고를 한 번에 물어볼 수 있는 대시보드<br>
-<sub>1인 개발 (사이드 프로젝트) · 2026.06, 2026.12 고도화</sub><br>
+<sub>개인 프로젝트 · 2026.06, 2026.12 고도화</sub><br>
 `scikit-learn` `FastAPI` `LangChain` `Groq LLM` `Streamlit`
 
 </td>
