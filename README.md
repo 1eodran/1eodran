@@ -15,7 +15,7 @@
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc.png" width="100%" alt="고장 확률 96.8%와 위험한 부품을 기계 그림에 표시한 고장 예측 화면"></a></td>
+<td width="38%"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc.png" width="100%" alt="즉시 가동 중단 안내와 위험한 부품을 기계 그림에 빨갛게 표시한 고장 예측 화면"></a></td>
 <td width="62%">
 
 [**CNC 설비고장 예측 AI Agent**](https://github.com/1eodran/cnc_milling_machine)<br>
