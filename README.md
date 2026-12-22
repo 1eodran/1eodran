@@ -2,7 +2,7 @@
 
 ### 기술 스택
 
-<img src="images/stack.svg" alt="Python, Java, Spring, MySQL, scikit-learn, Docker, AWS, Linux, Git">
+<img src="images/stack.svg" alt="Python, Java, Spring, MySQL, scikit-learn, Jupyter, Docker, AWS, Linux, Git">
 
 ### 프로젝트
 
