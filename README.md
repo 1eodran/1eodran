@@ -4,7 +4,7 @@
 
 <table>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_delivery.png" width="100%" alt="누적 포인트에 따라 Lv4~Lv9 건물로 자란 창원시 도서관 지도"></a></td>
+<td width="38%"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_home.png" width="100%" alt="누적 포인트에 따라 Lv4~Lv9 건물로 자란 창원시 도서관 지도"></a></td>
 <td width="62%">
 
 [**배달도서관**](https://github.com/1eodran/library_delivery)<br>
@@ -15,7 +15,7 @@
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc_machine.png" width="100%" alt="고장 위험이 있는 모터, 스핀들, 공구, 테이블을 빨갛게 표시한 기계 그림"></a></td>
+<td width="38%"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc_result.png" width="100%" alt="즉시 가동 중단 안내와 이유, 위험한 부품을 빨갛게 표시한 기계 그림"></a></td>
 <td width="62%">
 
 [**CNC 설비고장 예측 AI Agent**](https://github.com/1eodran/cnc_milling_machine)<br>
@@ -26,7 +26,7 @@
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/miniproject5"><img src="images/review.png" width="100%" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
+<td width="38%"><a href="https://github.com/1eodran/miniproject5"><img src="images/review_shelf.png" width="100%" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
 <td width="62%">
 
 [**RE: VIEW**](https://github.com/1eodran/miniproject5)<br>
