@@ -4,8 +4,8 @@
 
 <table>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_home.png" width="100%" alt="누적 포인트에 따라 Lv4~Lv9 건물로 자란 창원시 도서관 지도"></a></td>
-<td width="62%">
+<td width="30%" align="center"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_home.png" width="200" alt="누적 포인트에 따라 Lv4~Lv9 건물로 자란 창원시 도서관 지도"></a></td>
+<td width="70%">
 
 [**배달도서관**](https://github.com/1eodran/library_delivery)<br>
 창원시 도서관 13곳의 책을 검색해 배달받고, 도서관 키우기 · AI 월간 리캡으로 재미있게 독서하는 웹 서비스 (전국으로 확장 가능한 구조)<br>
@@ -15,8 +15,8 @@
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc_result.png" width="100%" alt="즉시 가동 중단 안내와 이유, 위험한 부품을 빨갛게 표시한 기계 그림"></a></td>
-<td width="62%">
+<td width="30%" align="center"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc_result.png" width="200" alt="즉시 가동 중단 안내와 이유, 위험한 부품을 빨갛게 표시한 기계 그림"></a></td>
+<td width="70%">
 
 [**미리밀링**](https://github.com/1eodran/cnc_milling_machine)<br>
 CNC 밀링머신의 고장 위험과 공구 주문 시점을 알려 주고, 고장과 재고를 한 번에 물어볼 수 있는 대시보드<br>
@@ -26,8 +26,8 @@ CNC 밀링머신의 고장 위험과 공구 주문 시점을 알려 주고, 고�
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://github.com/1eodran/miniproject6"><img src="images/review_shelf.png" width="100%" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
-<td width="62%">
+<td width="30%" align="center"><a href="https://github.com/1eodran/miniproject6"><img src="images/review_shelf.png" width="200" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
+<td width="70%">
 
 [**RE: VIEW**](https://github.com/1eodran/miniproject6)<br>
 리뷰로 AI 책 표지를 만드는 독서 기록 서비스. 코드를 병합하면 테스트 · 빌드 · AWS 배포가 자동으로 이어짐<br>
