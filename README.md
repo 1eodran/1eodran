@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td width="30%" align="center"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_home.png" width="200" alt="누적 포인트에 따라 Lv4~Lv9 건물로 자란 창원시 도서관 지도"></a></td>
+<td width="30%" align="center"><a href="https://github.com/1eodran/library_delivery"><img src="images/library_wide.png" width="200" alt="누적 포인트에 따라 Lv4~Lv9 건물로 자란 창원시 도서관 지도"></a></td>
 <td width="70%">
 
 [**배달도서관**](https://github.com/1eodran/library_delivery)<br>
@@ -17,7 +17,7 @@
 </td>
 </tr>
 <tr>
-<td width="30%" align="center"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc_result.png" width="200" alt="즉시 가동 중단 안내와 이유, 위험한 부품을 빨갛게 표시한 기계 그림"></a></td>
+<td width="30%" align="center"><a href="https://github.com/1eodran/cnc_milling_machine"><img src="images/cnc_wide.png" width="200" alt="미리밀링 로고와 위험한 부품을 빨갛게 표시한 밀링머신 그림"></a></td>
 <td width="70%">
 
 [**미리밀링**](https://github.com/1eodran/cnc_milling_machine)<br>
@@ -28,7 +28,7 @@ CNC 밀링머신의 고장 위험과 공구 주문 시점을 알려 주고, 고�
 </td>
 </tr>
 <tr>
-<td width="30%" align="center"><a href="https://github.com/1eodran/miniproject6"><img src="images/review_shelf.png" width="200" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
+<td width="30%" align="center"><a href="https://github.com/1eodran/miniproject6"><img src="images/review_wide.png" width="200" alt="AI로 만든 책 표지가 꽂힌 책장 화면"></a></td>
 <td width="70%">
 
 [**RE: VIEW**](https://github.com/1eodran/miniproject6)<br>
