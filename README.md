@@ -28,7 +28,7 @@ CNC 밀링머신의 고장 위험과 공구 주문 시점을 알려 주고, 고�
 </td>
 </tr>
 <tr>
-<td width="30%" align="center"><a href="https://github.com/1eodran/miniproject6"><img src="images/review_books.png" width="200" alt="RE: VIEW 로고와 AI로 만든 책 표지가 꽂힌 책장"></a></td>
+<td width="30%" align="center"><a href="https://github.com/1eodran/miniproject6"><img src="images/review_mybooks.png" width="200" alt="RE: VIEW 로고와 AI로 만든 책 표지가 꽂힌 책장"></a></td>
 <td width="70%">
 
 [**RE: VIEW**](https://github.com/1eodran/miniproject6)<br>
