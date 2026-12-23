@@ -1,4 +1,4 @@
-<img src="images/banner-navy.svg" width="100%" alt="안녕하세요, 권수현입니다. 필요한 데이터를 직접 모아 서비스를 끝까지 만듭니다.">
+<img src="images/banner-slim.svg" width="100%" alt="안녕하세요, 권수현입니다. 필요한 데이터를 직접 모아 서비스를 끝까지 만듭니다.">
 
 ### 프로젝트
 
