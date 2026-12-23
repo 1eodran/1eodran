@@ -34,6 +34,7 @@ CNC 밀링머신의 고장 위험과 공구 주문 시점을 알려 주고, 고�
 [**RE: VIEW**](https://github.com/1eodran/miniproject6)<br>
 리뷰로 AI 책 표지를 만드는 독서 기록 서비스. 코드를 병합하면 테스트 · 빌드 · AWS 배포가 자동으로 이어짐<br>
 <sub>팀 프로젝트 · 2026.12 · [5차 백엔드 개발](https://github.com/1eodran/miniproject5) → 6차 AWS 배포</sub><br>
+<sub>담당: 도서 검색 · 내 서재 API (5차), EC2 배포 환경 · Auto Scaling · EKS (6차)</sub><br>
 `AWS` `CodePipeline` `Spring Boot` `React` `PostgreSQL` `OpenAI Images`
 
 </td>
